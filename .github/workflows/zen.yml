@@ -28,9 +28,9 @@ jobs:
       - name: 4. Obtener configuración base de Void 
         run: |
           cd linux-src
-          wget -O fixdep-largefile.patch https://github.com/void-linux/void-packages/raw/refs/heads/master/srcpkgs/linux7.2/patches/fixdep-largefile.patch
+          wget -O fixdep-largefile.patch https://github.com/void-linux/void-packages/raw/refs/heads/master/srcpkgs/linux7.3/patches/fixdep-largefile.patch
           patch -p1 -N --batch < fixdep-largefile.patch
-          wget -O parche.patch https://github.com/void-linux/void-packages/raw/refs/heads/master/srcpkgs/linux7.2/patches/fix-ccache.patch
+          wget -O parche.patch https://github.com/void-linux/void-packages/raw/refs/heads/master/srcpkgs/linux7.3/patches/fix-ccache.patch
           patch -p1 -N --batch < parche.patch 
           wget -O .config https://gitlab.archlinux.org/archlinux/packaging/packages/linux-zen/-/raw/main/config.x86_64
           #git config --global user.email "javierc@noreply.com"
